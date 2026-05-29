@@ -1,0 +1,176 @@
+full name,age,residence,affiliation,finish,used name,surname,series,last episode,recruited on,LGBTQ,african descent,caribbean descent,east asian descent,south asian descent,middle east/north african descent,BAME,gender
+Alan Carr,49,,Traitor,Winner,Alan,Carr,UKC1,9,,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,male
+Cat Burns,25,,Traitor,Banished,Cat,Burns,UKC1,9,,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,TRUE,female
+Celia Imrie,73,,Faithful,Murdered,Celia,Imrie,UKC1,8,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,female
+Charlotte Church,39,,Faithful,Murdered,Charlotte,Church,UKC1,5,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,female
+Clare Balding,54,,Faithful,Banished,Clare,Balding,UKC1,4,,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,female
+David Olusoga,55,,Faithful,Runner-up,David,Olusoga,UKC1,9,,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,TRUE,male
+Joe Marler,35,,Faithful,Banished,Joe M.,Marler,UKC1,9,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,male
+Joe Wilkinson,50,,Faithful,Murdered,Joe W.,Wilkinson,UKC1,6,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,male
+Jonathan Ross,64,,Traitor,Banished,Jonathan,Ross,UKC1,7,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,male
+Kate Garraway,58,,Faithful,Banished,Kate,Garraway,UKC1,8,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,female
+Lucy Beaumont,42,,Faithful,Murdered,Lucy,Beaumont,UKC1,7,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,female
+Mark Bonnar,56,,Faithful,Banished,Mark,Bonnar,UKC1,6,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,male
+Nick Mohammed,45,,Faithful,Runner-up,Nick,Mohammed,UKC1,9,,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,TRUE,male
+Niko Omilana,27,,Faithful,Banished,Niko,Omilana,UKC1,3,,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,TRUE,male
+Paloma Faith,44,,Faithful,Murdered,Paloma,Faith,UKC1,2,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,female
+Ruth Codd,29,,Faithful,Murdered,Ruth,Codd,UKC1,4,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,female
+Stephen Fry,68,,Faithful,Banished,Stephen,Fry,UKC1,6,,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,male
+Tameka Empson,48,,Faithful,Banished,Tameka,Empson,UKC1,3,,FALSE,TRUE,TRUE,FALSE,FALSE,FALSE,TRUE,female
+Tom Daley,31,,Faithful,Murdered,Tom,Daley,UKC1,3,,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,male
+Aaron Evans,24,"Portsmouth, England",Faithful,Winner,Aaron,Evans,UKS1,12,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,male
+Aisha Birley,23,"Manchester, England",Faithful,Murdered,Aisha,Birley,UKS1,2,,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,TRUE,female
+Alex Gray,26,"London, England",Faithful,Murdered,Alex,Gray,UKS1,8,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,female
+Alyssa Chan,21,"Cork, Ireland",Traitor,Banished,Alyssa,Chan,UKS1,6,,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,TRUE,female
+Amanda Lovett,54,"Swansea, Wales",Traitor,Banished,Amanda,Lovett,UKS1,10,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,female
+Amos Ogunkoya,30,"North London, England",Faithful,Murdered,Amos,Ogunkoya,UKS1,9,,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,TRUE,male
+Andrea Addison,72,"Brussels, Belgium",Faithful,Murdered,Andrea,Addison,UKS1,11,,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,female
+Claire Barratt,43,"Hull, England",Faithful,Murdered,Claire,Barratt,UKS1,3,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,female
+Fay Greaves,59,"Bury St Edmunds, England",Faithful,Murdered,Fay,Greaves,UKS1,10,,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,TRUE,female
+Hannah Byczkowski,32,"London, England",Faithful,Winner,Hannah,Byczkowski,UKS1,12,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,female
+Imran Nasim,23,"Burgess Hill, England",Faithful,Banished,Imran,Nasim,UKS1,3,,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,TRUE,male
+Ivan Brett,32,"Polruan, England",Faithful,Banished,Ivan,Brett,UKS1,4,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,male
+John McManus,49,"Edinburgh, Scotland",Faithful,Murdered,John,McManus,UKS1,5,,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,male
+Kieran Tompsett,42,"Stevenage, England",Traitor,Banished,Kieran,Tompsett,UKS1,12,11,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,male
+Maddy Smedley,29,"Swanley, England",Faithful,Banished,Maddy,Smedley,UKS1,11,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,female
+Matt Harris,23,"Melbourn, England",Faithful,Murdered,Matt,Harris,UKS1,6,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,male
+Meryl Williams,25,"Edinburgh, Scotland",Faithful,Winner,Meryl,Williams,UKS1,12,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,female
+Nicky Wilding,45,"South Croydon, England",Faithful,Banished,Nicky,Wilding,UKS1,2,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,female
+Rayan Rachedi,25,"North London, England",Faithful,Banished,Rayan,Rachedi,UKS1,7,,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,TRUE,male
+Theo Mayne,26,"Leeds, England",Faithful,Banished,Theo,Mayne,UKS1,9,,TRUE,FALSE,TRUE,FALSE,FALSE,FALSE,TRUE,male
+Tom Elderfield,24,"Chesham, England",Faithful,Banished,Tom,Elderfield,UKS1,5,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,male
+Wilfred Webster,28,"North London, England",Traitor,Banished,Wilfred,Webster,UKS1,12,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,male
+Andrew Jenkins,45,"Talbot Green, Wales",Traitor,Banished,Andrew,Jenkins,UKS2,12,8,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,male
+Anthony Mathurin,44,"Birmingham, England",Faithful,Banished,Anthony,Mathurin,UKS2,6,,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,TRUE,male
+Ash Bibi,45,"London, England",Traitor,Banished,Ash,Bibi,UKS2,5,,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,TRUE,female
+Aubrey Emerson,67,"Loughborough, England",Faithful,Murdered,Aubrey,Emerson,UKS2,2,,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,male
+Brian Davidson,33,"Glasgow, Scotland",Faithful,Banished,Brian,Davidson,UKS2,4,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,male
+Charlie Bees,34,"Bristol, England",Faithful,Murdered,Charlie,Bees,UKS2,9,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,female
+Charlotte Chilton,32,"Atherstone, England",Faithful,Banished,Charlotte,Chilton,UKS2,9,,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,female
+Diane Carson,63,"Lytham St Annes, England",Faithful,Murdered,Diane,Carson,UKS2,7,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,female
+Evie Morrison,29,"Inverness, Scotland",Faithful,Banished,Evie,Morrison,UKS2,12,,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,female
+Harry Clark,22,"Slough, England",Traitor,Winner,Harry,Clark,UKS2,12,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,male
+Jasmine Boatswain,26,"London, England",Faithful,Banished,Jasmine,Boatswain,UKS2,11,,FALSE,TRUE,TRUE,FALSE,FALSE,FALSE,TRUE,female
+Jaz Singh,30,"Manchester, England",Faithful,Banished,Jaz,Singh,UKS2,12,,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,TRUE,male
+Jonny Holloway,31,"Luton, England",Faithful,Banished,Jonny,Holloway,UKS2,5,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,male
+Kyra Johnson,21,"Kent, England",Faithful,Murdered,Kyra,Johnson,UKS2,3,,FALSE,TRUE,TRUE,FALSE,TRUE,FALSE,TRUE,female
+Meg Corrick,22,"Hereford, England",Faithful,Murdered,Meg,Corrick,UKS2,5,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,female
+Miles Asteri,37,"Worcester, England",Traitor,Banished,Miles,Asteri,UKS2,7,2,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,TRUE,male
+Mollie Pearce,21,"Bristol, England",Faithful,Runner-up,Mollie,Pearce,UKS2,12,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,female
+Paul Gorton,36,"Manchester, England",Traitor,Banished,Paul,Gorton,UKS2,8,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,male
+Ross Carson,28,"Lytham St Annes, England",Traitor,Banished,Ross,Carson,UKS2,10,9,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,male
+Sonja Clarke,66,"Poulton-le-Fylde, England",Faithful,Banished,Sonja,Clarke,UKS2,2,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,female
+Tracey Griffin,58,"Inverness, Scotland",Faithful,Murdered,Tracey,Griffin,UKS2,6,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,female
+Zack Davies,27,"London, England",Faithful,Murdered,Zack,Davies,UKS2,11,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,male
+Alex Oleksy,29,"Whitby, England",Faithful,Banished,Alex,Oleksy,UKS3,8,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,male
+Alexander Dragonetti,38,"London, England",Faithful,Banished,Alexander,Dragonetti,UKS3,12,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,male
+Anna Duke,28,"Blessington, Ireland",Faithful,Murdered,Anna,Duke,UKS3,8,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,female
+Armani Gouveia,27,"London, England",Traitor,Banished,Armani,Gouveia,UKS3,3,,FALSE,TRUE,TRUE,FALSE,FALSE,FALSE,TRUE,female
+Charlotte Berman,32,"Basingstoke, England",Traitor,Banished,Charlotte,Berman,UKS3,12,8,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,female
+Dan Bird,33,"Liverpool, England",Faithful,Banished,Dan,Bird,UKS3,6,,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,male
+Elen Wyn,24,"Cardiff, Wales",Faithful,Banished,Elen,Wyn,UKS3,2,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,female
+Fozia Fazil,50,"Birmingham, England",Faithful,Murdered,Fozia,Fazil,UKS3,7,,FALSE,FALSE,FALSE,FALSE,TRUE,TRUE,TRUE,female
+Francesca Rowan-Plowden,44,"Rye, England",Faithful,Banished,Francesca,Rowan-Plowden,UKS3,12,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,female
+Freddie Fraser,20,"Peterborough, England",Traitor,Banished,Freddie,Fraser,UKS3,11,10,FALSE,TRUE,TRUE,FALSE,FALSE,FALSE,TRUE,male
+Jack Marriner-Brown,24,"Bridlington, England",,Eliminated,Jack,Marriner-Brown,UKS3,1,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,male
+Jake Brown,28,"Barrow-in-Furness, England",Faithful,Winner,Jake,Brown,UKS3,12,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,male
+Joe Scott,37,"Southampton, England",Faithful,Murdered,Joe,Scott,UKS3,10,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,male
+Kasim Ahmed,33,"Cambridge, England",Faithful,Banished,Kasim,Ahmed,UKS3,4,,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,TRUE,male
+Keith Stewart,65,"Bournemouth, England",Faithful,Murdered,Keith,Stewart,UKS3,2,,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,TRUE,male
+Leanne Quigley,28,"Holywell, Wales",Faithful,Winner,Leanne,Quigley,UKS3,12,,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,female
+Leon Jackman,40,"Ilkeston, England",Faithful,Banished,Leon,Jackman,UKS3,9,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,male
+Linda Rands,70,"Hitchin, England",Traitor,Banished,Linda,Rands,UKS3,7,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,female
+Lisa Coupland,62,"Mawgan-in-Meneage, England",Faithful,Murdered,Lisa,Coupland,UKS3,9,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,female
+Livi Deane,26,"Horsham, England",Faithful,Murdered,Livi,Deane,UKS3,6,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,female
+Maia Gouveia,25,"Epping, England",Faithful,Murdered,Maia,Gouveia,UKS3,4,,FALSE,TRUE,TRUE,FALSE,FALSE,FALSE,TRUE,female
+Minah Shannon,29,"Liverpool, England",Traitor,Banished,Minah,Shannon,UKS3,10,,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,TRUE,female
+Nathan Khider,39,"London, England",Faithful,Banished,Nathan,Khider,UKS3,2,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,male
+Tyler Smith,29,"Leicester, England",Faithful,Banished,Tyler,Smith,UKS3,5,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,male
+Yin Lü,34,"Reading, England",Faithful,Murdered,Yin,Lü,UKS3,1,,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,TRUE,female
+Adam Waughman,34,"Romford, England",Faithful,Murdered,Adam,Waughman,UKS4,8,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,male
+Amanda Collier,57,"Brighton, England",Faithful,Banished,Amanda,Collier,UKS4,5,,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,female
+Ben,66,"Hampshire, England",Faithful,Murdered,Ben,,UKS4,3,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,male
+Ellie Buckley,33,"London, England",Faithful,Banished,Ellie,Buckley,UKS4,9,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,female
+Faraaz Noor,22,"Middlesbrough, England",Faithful,Banished,Faraaz,Noor,UKS4,12,,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,TRUE,male
+Fiona Hughes,62,"Swansea, Wales",Traitor,Banished,Fiona,Hughes,UKS4,6,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,female
+Harriet Tyce,52,"London, England",Faithful,Banished,Harriet,Tyce,UKS4,7,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,female
+Hugo Lodge,51,"London, England",Traitor,Banished,Hugo,Lodge,UKS4,3,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,male
+Jack Butler,29,"Hatfield Heath, England",Faithful,Banished,Jack,Butler,UKS4,12,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,male
+Jade Scott,25,"Warwick, England",Faithful,Banished,Jade,Scott,UKS4,12,,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,TRUE,female
+James Baker,38,"Weymouth, England",Faithful,Banished,James,Baker,UKS4,12,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,male
+Jessie Stride,28,"Hull, England",Faithful,Murdered,Jessie,Stride,UKS4,9,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,female
+Judy Wilson,60,"Doncaster, England",Faithful,Banished,Judy,Wilson,UKS4,2,,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,TRUE,female
+Matthew Hyndman,35,"Edinburgh, Scotland",Faithful,Banished,Matthew,Hyndman,UKS4,10,,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,male
+Maz Bana,59,"Preston, England",Faithful,Murdered,Maz,Bana,UKS4,5,,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,TRUE,male
+Netty Österberg,42,"Glasgow, Scotland",Faithful,Murdered,Netty,Österberg,UKS4,2,,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,TRUE,female
+Rachel Duffy,42,"Newry, Northern Ireland",Traitor,Winner,Rachel,Duffy,UKS4,12,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,female
+Reece Ward,27,"Sheffield, England",Faithful,Murdered,Reece,Ward,UKS4,6,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,male
+Ross Garshong,37,"London, England",Faithful,Banished,Ross,Garshong,UKS4,4,,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,TRUE,male
+Roxy Wilson,32,"Amsterdam, Netherlands",Faithful,Murdered,Roxy,Wilson,UKS4,11,,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,TRUE,female
+Sam Little,34,"Yarm, England",Faithful,Banished,Sam,Little,UKS4,8,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,male
+Stephen Libby,32,"London, England",Traitor,Winner,Stephen,Libby,UKS4,12,,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,male
+Amanda Clark-Stoner,30,"Carlisle, Pennsylvania",Faithful,Walked,Amanda,Clark-Stoner,USS1,5,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,female
+Andie Vanacore,30,"Reno, Nevada",Faithful,Runner-up,Andie,Vanacore,USS1,10,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,non-binary
+Anjelica Conti,28,"Staten Island, New York",Faithful,Murdered,Anjelica,Conti,USS1,7,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,female
+Arie Luyendyk Jr.,40,"Scottsdale, Arizona",Traitor,Walked,Arie,Luyendyk Jr.,USS1,10,7,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,male
+Azra Valani,35,"Los Angeles, California",Faithful,Murdered,Azra,Valani,USS1,4,,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,TRUE,female
+Bam Nieves,33,"Rye, New York",Faithful,Murdered,Bam,Nieves,USS1,3,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,male
+Brandi Glanville,49,"Beverly Hills, California",Faithful,Banished,Brandi,Glanville,USS1,3,,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,female
+Christian de la Torre,28,"Los Angeles, California",Traitor,Banished,Christian,de la Torre,USS1,9,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,male
+Cirie Fields,51,"Jersey City, New Jersey",Traitor,Winner,Cirie,Fields,USS1,10,,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,TRUE,female
+Cody Calafiore,32,"New York City, New York",Traitor,Banished,Cody,Calafiore,USS1,6,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,male
+Geraldine Moreno,29,"North Hollywood, California",Faithful,Banished,Geraldine,Moreno,USS1,2,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,female
+Kate Chastain,39,"Fort Lauderdale, Florida",Faithful,Banished,Kate,Chastain,USS1,10,,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,female
+Kyle Cooke,39,"New York City, New York",Faithful,Banished,Kyle,Cooke,USS1,5,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,male
+Michael Davidson,35,"Oneida, Kentucky",Faithful,Banished,Michael,Davidson,USS1,4,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,male
+Quentin Jiles,32,"Houston, Texas",Faithful,Runner-up,Quentin,Jiles,USS1,10,,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,TRUE,male
+Rachel Reilly,37,"Birmingham, Alabama",Faithful,Banished,Rachel,Reilly,USS1,8,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,female
+Reza Farahan,48,"Los Angeles, California",Faithful,Murdered,Reza,Farahan,USS1,2,,TRUE,FALSE,FALSE,FALSE,FALSE,TRUE,TRUE,male
+Ryan Lochte,37,"Gainesville, Florida",Faithful,Murdered,Ryan,Lochte,USS1,5,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,male
+Shelbe Rodriguez,31,"Beaumont, Texas",Faithful,Banished,Shelbe,Rodriguez,USS1,7,,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,TRUE,female
+Stephenie LaGrossa Kendrick,42,"Dunedin, Florida",Faithful,Murdered,Stephenie,Kendrick,USS1,9,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,female
+Bergie Bergersen,24,"Cottage Grove, Minnesota",Faithful,Murdered,Bergie,Bergersen,USS2,8,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,male
+CT Tamburello,43,"Boston, Massachusetts",Faithful,Winner,CT,Tamburello,USS2,11,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,male
+Dan Gheesling,40,"Dearborn, Michigan",Traitor,Banished,Dan,Gheesling,USS2,6,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,male
+Deontay Wilder,37,"Tuscaloosa, Alabama",Faithful,Walked,Deontay,Wilder,USS2,4,,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,TRUE,male
+Ekin-Su Cülcüloğlu,29,"London, United Kingdom",Faithful,Murdered,Ekin-Su,Cülcüloğlu,USS2,4,,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,TRUE,female
+Janelle Pierzina,43,"Lakeville, Minnesota",Faithful,Banished,Janelle,Pierzina,USS2,5,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,female
+John Bercow,60,"London, United Kingdom",Faithful,Murdered,John,Bercow,USS2,10,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,male
+Johnny Bananas,41,"Fullerton, California",Faithful,Murdered,Bananas,Devenanzio,USS2,2,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,male
+Kate Chastain,40,"Fort Lauderdale, Florida",Traitor,Banished,Kate,Chastain,USS2,11,9,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,female
+Kevin Kreider,40,"Los Angeles, California",Faithful,Murdered,Kevin,Kreider,USS2,9,,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,TRUE,male
+Larsa Pippen,49,"Miami, Florida",Faithful,Banished,Larsa,Pippen,USS2,4,,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,TRUE,female
+MJ Javid,51,"Beverly Hills, California",Faithful,Banished,MJ,Javid,USS2,11,,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,TRUE,female
+Maks Chmerkovskiy,43,"Los Angeles, California",Faithful,Banished,Maks,Chmerkovskiy,USS2,3,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,male
+Marcus Jordan,32,"Miami, Florida",Faithful,Murdered,Marcus,Jordan,USS2,3,,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,TRUE,male
+Parvati Shallow,40,"Los Angeles, California",Traitor,Banished,Parvati,Shallow,USS2,8,1,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,female
+Peppermint,43,"New York City, New York",Faithful,Banished,Peppermint,,USS2,2,,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,TRUE,female
+Peter Weber,32,"Westlake Village, California",Faithful,Banished,Peter,Weber,USS2,9,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,male
+Phaedra Parks,49,"Atlanta, Georgia",Traitor,Banished,Phaedra,Parks,USS2,10,,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,TRUE,female
+Sandra Diaz-Twine,49,"Fayetteville, North Carolina",Faithful,Banished,Sandra,Diaz-Twine,USS2,11,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,female
+Shereé Whitfield,53,"Atlanta, Georgia",Faithful,Murdered,Shereé,Whitfield,USS2,11,,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,TRUE,female
+Tamra Judge,56,"Orange County, California",Faithful,Murdered,Tamra,Judge,USS2,5,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,female
+Trishelle Cannatella,43,"New Orleans, Louisiana",Faithful,Winner,Trishelle,Cannatella,USS2,11,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,female
+Bob Harper,58,"New York City, New York",Faithful,Murdered,Bob H.,Harper,USS3,6,,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,male
+Bob the Drag Queen,37,"New York City, New York",Traitor,Banished,Bob TDQ,the Drag Queen,USS3,4,,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,TRUE,non-binary
+Britney Haynes,36,"Tulsa, Oklahoma",Traitor,Banished,Britney,Haynes,USS3,11,10,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,female
+Carolyn Wiger,37,"Hugo, Minnesota",Traitor,Banished,Carolyn,Wiger,USS3,9,,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,female
+Chanel Ayan,45,"Dubai, United Arab Emirates",Faithful,Murdered,Ayan,Ayan,USS3,3,,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,TRUE,female
+Chrishell Stause,42,"Los Angeles, California",Faithful,Murdered,Chrishell,Stause,USS3,8,,TRUE,FALSE,FALSE,TRUE,FALSE,FALSE,TRUE,female
+Ciara Miller,28,"New York City, New York",Faithful,Banished,Ciara,Miller,USS3,8,,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,TRUE,female
+Danielle Reyes,52,"San Francisco, California",Traitor,Banished,Danielle,Reyes,USS3,11,,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,TRUE,female
+Derrick Levasseur,40,"Providence, Rhode Island",Faithful,Murdered,Derrick,Levasseur,USS3,7,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,male
+Dolores Catania,53,"Edgewater, New Jersey",Faithful,Winner,Dolores,Catania,USS3,11,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,female
+Dorinda Medley,59,"New York City, New York",Faithful,Murdered,Dorinda,Medley,USS3,2,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,female
+Dylan Efron,32,"Manhattan Beach, California",Faithful,Winner,Dylan,Efron,USS3,11,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,male
+Gabby Windey,33,"Los Angeles, California",Faithful,Winner,Gabby,Windey,USS3,11,,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,female
+Ivar Mountbatten,61,"Uffculme, England",Faithful,Winner,Ivar,Mountbatten,USS3,11,,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,male
+Jeremy Collins,46,"Foxborough, Massachusetts",Faithful,Murdered,Jeremy,Collins,USS3,4,,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,TRUE,male
+Nikki Garcia,40,"Napa, California",Faithful,Banished,Nikki,Garcia,USS3,5,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,female
+Rob Mariano,48,"Pensacola, Florida",Traitor,Banished,Rob,Mariano,USS3,7,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,male
+Robyn Dixon,45,"Columbia, Maryland",Faithful,Murdered,Robyn,Dixon,USS3,5,,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,TRUE,female
+Sam Asghari,30,"Los Angeles, California",Faithful,Murdered,Sam,Asghari,USS3,9,,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,TRUE,male
+Tom Sandoval,41,"Los Angeles, California",Faithful,Murdered,Tom,Sandoval,USS3,10,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,male
+Tony Vlachos,50,"Allendale, New Jersey",Faithful,Banished,Tony,Vlachos,USS3,3,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,male
+Wells Adams,40,"Los Angeles, California",Faithful,Banished,Wells,Adams,USS3,2,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,male
+Wes Bergmann,39,"Leawood, Kansas",Faithful,Banished,Wes,Bergmann,USS3,6,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,male
